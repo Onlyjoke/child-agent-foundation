@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "preserve",
+    "strict": true,
+    "noImplicitOverride": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "paths": {
+      "@child-agent/core": ["./packages/core/src/index.ts"],
+      "@child-agent/core/render": ["./packages/core/src/render/index.ts"],
+      "@child-agent/core/text": ["./packages/core/src/text/index.ts"],
+      "@child-agent/core/audio": ["./packages/core/src/audio/index.ts"],
+      "@child-agent/core/presentation": ["./packages/core/src/presentation/index.ts"],
+      "@child-agent/core/catalog": ["./packages/core/src/catalog/index.ts"],
+      "@child-agent/core/text-realization": ["./packages/core/src/text-realization/index.ts"],
+      "@child-agent/core/audio-realization": ["./packages/core/src/audio-realization/index.ts"],
+      "@child-agent/core/bundle": ["./packages/core/src/bundle/index.ts"],
+      "@child-agent/shared": ["./packages/shared/src/index.ts"]
+    }
+  }
+}

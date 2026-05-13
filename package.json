@@ -1,0 +1,22 @@
+{
+  "name": "child-agent-foundation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Provider-independent foundation packages for child-safe learning and chat apps.",
+  "scripts": {
+    "build": "pnpm -r --if-present build",
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "lint": "eslint .",
+    "clean": "pnpm -r --if-present clean",
+    "pack:dry-run": "node scripts/pack-dry-run.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  }
+}
