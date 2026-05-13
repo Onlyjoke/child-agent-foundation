@@ -13,6 +13,7 @@ The root barrel is the stable public surface. It exports:
 - `events` — minimized parent-event derivation
 - `voice` — interface-only voice boundaries
 - `response` — response mode selection contracts
+- `conversation` — language, thread, continuation, and constraint contracts
 - `orchestration` — canonical decision-flow composition
 - `output` — output planning contracts
 
@@ -26,6 +27,7 @@ import { ... } from '@child-agent/core/text';
 import { ... } from '@child-agent/core/audio';
 import { ... } from '@child-agent/core/presentation';
 import { ... } from '@child-agent/core/catalog';
+import { ... } from '@child-agent/core/conversation';
 import { ... } from '@child-agent/core/text-realization';
 import { ... } from '@child-agent/core/audio-realization';
 import { ... } from '@child-agent/core/bundle';

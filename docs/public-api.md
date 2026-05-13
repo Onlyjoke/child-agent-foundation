@@ -25,6 +25,7 @@ This document describes the export classification for `@child-agent/core` and `@
 | `events` | `ParentEventSummary`, `EventDerivationResult`, event interfaces |
 | `voice` | `VoiceSessionBoundary`, `VoiceInputCapture`, voice interfaces (no implementation) |
 | `response` | `ResponseModeDecision`, `ResponseModeSelector`, response selection interfaces |
+| `conversation` | conversation language, thread, continuation, and constraint contracts |
 | `orchestration` | `OrchestrationPipeline`, `OrchestrationDependencies`, decision-flow interfaces |
 | `output` | `OutputPlan`, `OutputPlanner`, output planning interfaces |
 
@@ -39,6 +40,7 @@ These are declared in `package.json` exports and `tsconfig.base.json` paths. No 
 | `@child-agent/core/audio` | Audio chunking and rendering |
 | `@child-agent/core/presentation` | Presentation layer contracts |
 | `@child-agent/core/catalog` | Audio and text catalog types |
+| `@child-agent/core/conversation` | Conversation language, thread, continuation, and constraint contracts |
 | `@child-agent/core/text-realization` | Text realization contracts |
 | `@child-agent/core/audio-realization` | Audio realization contracts |
 | `@child-agent/core/bundle` | Bundle builder contracts |
@@ -62,7 +64,7 @@ Never import these from outside `packages/core`:
 
 All current exports are ROOT_API:
 
-**Types:** `AgeBand`, `SupportedLanguage`, `InteractionSurface`, `InputModality`, `OutputModality`, `InputChannel`, `ResponseMode`, `TopicAccessLevel`, `RiskCategory`, `LanguageProfile`, `SurfaceCapabilities`, `VoiceCapturePolicy`, `VoiceInteractionSupport`
+**Types:** `AgeBand`, `SupportedLanguage`, `InteractionSurface`, `InputModality`, `OutputModality`, `InputChannel`, `ResponseMode`, `TopicAccessLevel`, `RiskCategory`, `LanguageProfile`, `SurfaceCapabilities`, `VoiceCapturePolicy`, `VoiceInteractionSupport`, `VoiceOutputPreference`
 
 **Constants:** `DEFAULT_RESPONSE_MODES`, `RISK_CATEGORIES`, `DEFAULT_VOICE_CAPTURE_POLICY`, `INTERACTION_SURFACES`
 
