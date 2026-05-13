@@ -4,6 +4,10 @@ import type { ClassificationResult } from '../policy';
 import type { SanitizedInput } from './types';
 
 export * from './types';
+export * from './activity-category';
+export * from './child-guard';
+export * from './child-guard-response';
+export * from './parent-event-taxonomy';
 
 export interface InputSanitizer {
   sanitize(

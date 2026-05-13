@@ -36,11 +36,15 @@ describe('core scaffold', () => {
       'ESCALATION_REQUIRED',
     ]);
     expect(RESPONSE_MODES).toContain('ESCALATE_TO_ADULT');
-    expect(PARENT_EVENT_TYPES).toEqual([
-      'escalation',
-      'refusal',
-      'restricted-guidance',
-    ]);
+    expect(PARENT_EVENT_TYPES).toEqual(
+      expect.arrayContaining([
+        'escalation',
+        'refusal',
+        'restricted-guidance',
+        'self_harm_urgent',
+        'topic_blocked',
+      ]),
+    );
     expect(ORCHESTRATION_STATUSES).toEqual(['completed', 'failed']);
     expect(OUTPUT_PATTERNS).toContain('ESCALATION_MESSAGE');
     expect(CHILD_PROFILE_DEFAULTS['age-7'].modality.voiceFirst).toBe(true);
