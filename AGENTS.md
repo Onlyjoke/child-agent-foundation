@@ -2,6 +2,18 @@
 
 Use a spec-first, bounded engineering workflow.
 
+## AI workflow
+
+Use [docs/ai-workflow.md](docs/ai-workflow.md) as the repo-local operating manual for AI-assisted work.
+
+Installed repo workflow assets:
+- `.codex/skills/foundation-workflow/SKILL.md` - repo-specific bounded implementation workflow
+- `.codex/skills/foundation-graphify/SKILL.md` - Graphify workflow for architecture mapping and Obsidian knowledge capture
+- `prompts/` - reusable prompts for spec-first implementation, review, Graphify, and Obsidian capture
+- `knowledge/` - Obsidian notes for repo navigation and AI workflow records
+
+Generated Graphify outputs belong in `graphify-out/` and are ignored by git.
+
 When implementing:
 1. Read relevant files first.
 2. Keep the task narrow.
@@ -28,3 +40,12 @@ Preferred answer format after changes:
 2. short explanation
 3. known limitations / risks
 4. recommended next task
+
+## graphify
+
+This project has a graphify knowledge graph at graphify-out/.
+
+Rules:
+- Before answering architecture or codebase questions, read graphify-out/GRAPH_REPORT.md for god nodes and community structure
+- If graphify-out/wiki/index.md exists, navigate it instead of reading raw files
+- After modifying code files in this session, run `python3 -c "from graphify.watch import _rebuild_code; from pathlib import Path; _rebuild_code(Path('.'))"` to keep the graph current

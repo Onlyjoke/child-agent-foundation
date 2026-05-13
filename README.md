@@ -118,6 +118,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 | [docs/spec-overview.md](docs/spec-overview.md) | What the spec documents cover and where they live |
 | [docs/repo-boundaries.md](docs/repo-boundaries.md) | What belongs here vs. in product shells |
 | [docs/testing.md](docs/testing.md) | Test structure, eval scenarios, commands |
+| [docs/ai-workflow.md](docs/ai-workflow.md) | Repo-local AI, Graphify, Obsidian, skill, and prompt workflow |
 
 ---
 

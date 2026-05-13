@@ -1,0 +1,39 @@
+{
+  "collapse-filter": false,
+  "search": "path:knowledge OR path:docs OR path:packages/spec OR path:packages/core",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:packages/spec",
+      "color": {
+        "a": 1,
+        "rgb": 16737792
+      }
+    },
+    {
+      "query": "path:packages/core",
+      "color": {
+        "a": 1,
+        "rgb": 3182430
+      }
+    },
+    {
+      "query": "path:docs",
+      "color": {
+        "a": 1,
+        "rgb": 5085903
+      }
+    },
+    {
+      "query": "path:knowledge",
+      "color": {
+        "a": 1,
+        "rgb": 8947848
+      }
+    }
+  ]
+}

@@ -14,6 +14,11 @@ coverage
 *.db
 *.db-shm
 *.db-wal
+graphify-out/
+.graphify_*.json
+.graphify_*.txt
+.graphify_*.svg
+.graphify_*.graphml
 tmp
 temp
 .tmp
